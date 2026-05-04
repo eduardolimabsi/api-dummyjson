@@ -1,0 +1,333 @@
+.detalhes-pagina {
+  padding-bottom: 40px;
+}
+
+.link-voltar {
+  display: inline-block;
+  color: #e94560;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+  transition: opacity 0.2s;
+}
+
+.link-voltar:hover {
+  opacity: 0.7;
+}
+
+/* Container principal */
+.detalhes-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* Imagens */
+.detalhes-imagens {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.imagem-principal-container {
+  width: 100%;
+  aspect-ratio: 1;
+  background: #f9f9f9;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.imagem-principal {
+  max-width: 90%;
+  max-height: 90%;
+  object-fit: contain;
+}
+
+.miniaturas {
+  display: flex;
+  gap: 10px;
+}
+
+.miniatura {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 5px;
+  cursor: pointer;
+  background: #f9f9f9;
+  transition: border-color 0.2s;
+}
+
+.miniatura:hover {
+  border-color: #999;
+}
+
+.miniatura.ativa {
+  border-color: #e94560;
+}
+
+/* Informações */
+.detalhes-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.detalhe-categoria {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: #888;
+  letter-spacing: 1px;
+}
+
+.detalhe-titulo {
+  font-size: 1.8rem;
+  color: #1a1a2e;
+  line-height: 1.3;
+}
+
+.detalhe-marca {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.detalhe-avaliacao {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.estrelas-detalhe {
+  font-size: 0.9rem;
+}
+
+.nota-detalhe {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* Preços */
+.detalhe-precos {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 15px 0;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+}
+
+.preco-original {
+  font-size: 1rem;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.preco-desconto {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #e94560;
+}
+
+.tag-desconto {
+  background: #e94560;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.detalhe-descricao {
+  color: #555;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* Informações extras */
+.detalhe-infos-extras {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+
+.info-item:not(:last-child) {
+  border-bottom: 1px solid #eee;
+}
+
+.info-label {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.info-valor {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.em-estoque {
+  color: #27ae60;
+}
+
+.sem-estoque {
+  color: #e74c3c;
+}
+
+/* Tags */
+.detalhe-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background: #eef;
+  color: #1a1a2e;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+/* Avaliacoes */
+.secao-avaliacoes {
+  margin-top: 40px;
+}
+
+.avaliacoes-titulo {
+  font-size: 1.3rem;
+  color: #1a1a2e;
+  margin-bottom: 20px;
+}
+
+.lista-avaliacoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 15px;
+}
+
+.card-avaliacao {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.avaliacao-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+}
+
+.avaliacao-nome {
+  color: #1a1a2e;
+  font-size: 0.95rem;
+}
+
+.avaliacao-estrelas {
+  font-size: 0.75rem;
+}
+
+.avaliacao-comentario {
+  color: #555;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.avaliacao-data {
+  color: #aaa;
+  font-size: 0.8rem;
+}
+
+/* Loading e erro (reutilizando os nomes da lista) */
+.carregando-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 0;
+  gap: 15px;
+  color: #888;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #e0e0e0;
+  border-top: 4px solid #e94560;
+  border-radius: 50%;
+  animation: girar 0.8s linear infinite;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.erro-container {
+  text-align: center;
+  padding: 80px 20px;
+  color: #888;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn-voltar {
+  display: inline-block;
+  background: #e94560;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: opacity 0.2s;
+}
+
+.btn-voltar:hover {
+  opacity: 0.85;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .detalhes-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 20px;
+  }
+
+  .detalhe-titulo {
+    font-size: 1.4rem;
+  }
+
+  .preco-desconto {
+    font-size: 1.5rem;
+  }
+
+  .lista-avaliacoes {
+    grid-template-columns: 1fr;
+  }
+}

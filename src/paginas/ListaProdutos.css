@@ -1,0 +1,142 @@
+.lista-produtos-pagina {
+  padding-bottom: 40px;
+}
+
+.lista-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.lista-titulo {
+  font-size: 2rem;
+  color: #1a1a2e;
+  margin-bottom: 8px;
+}
+
+.lista-subtitulo {
+  color: #777;
+  font-size: 1rem;
+}
+
+/* Filtros */
+.filtros-container {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.campo-busca {
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 0 14px;
+  transition: border-color 0.2s;
+}
+
+.campo-busca:focus-within {
+  border-color: #e94560;
+}
+
+.icone-busca {
+  flex-shrink: 0;
+}
+
+.input-busca {
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  font-size: 0.95rem;
+  outline: none;
+  background: transparent;
+}
+
+
+.select-categoria {
+  padding: 12px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  outline: none;
+  background: #fff;
+  cursor: pointer;
+  min-width: 200px;
+  transition: border-color 0.2s;
+}
+
+.select-categoria:focus {
+  border-color: #e94560;
+}
+
+/* Grid de produtos */
+.grid-produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.total-resultados {
+  color: #888;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+/* Carregando */
+.carregando-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 0;
+  gap: 15px;
+  color: #888;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #e0e0e0;
+  border-top: 4px solid #e94560;
+  border-radius: 50%;
+  animation: girar 0.8s linear infinite;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Erro e sem resultados */
+.erro-container,
+.sem-resultados {
+  text-align: center;
+  padding: 60px 20px;
+  color: #888;
+  font-size: 1.1rem;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .lista-titulo {
+    font-size: 1.5rem;
+  }
+
+  .filtros-container {
+    flex-direction: column;
+  }
+
+  .select-categoria {
+    min-width: 100%;
+  }
+
+  .grid-produtos {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+  }
+}
