@@ -14,7 +14,7 @@
   opacity: 0.7;
 }
 
-/* Container principal */
+
 .detalhes-container {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -25,7 +25,7 @@
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
 }
 
-/* Imagens */
+
 .detalhes-imagens {
   display: flex;
   flex-direction: column;
@@ -74,7 +74,7 @@
   border-color: #e94560;
 }
 
-/* Informações */
+
 .detalhes-info {
   display: flex;
   flex-direction: column;
@@ -105,16 +105,14 @@
   gap: 8px;
 }
 
-.estrelas-detalhe {
-  font-size: 0.9rem;
-}
+
 
 .nota-detalhe {
   color: #888;
   font-size: 0.9rem;
 }
 
-/* Preços */
+
 .detalhe-precos {
   display: flex;
   align-items: center;
@@ -152,7 +150,7 @@
   font-size: 0.95rem;
 }
 
-/* Informações extras */
+
 .detalhe-infos-extras {
   display: flex;
   flex-direction: column;
@@ -192,7 +190,7 @@
   color: #e74c3c;
 }
 
-/* Tags */
+
 .detalhe-tags {
   display: flex;
   gap: 8px;
@@ -207,7 +205,7 @@
   font-size: 0.8rem;
 }
 
-/* Avaliacoes */
+
 .secao-avaliacoes {
   margin-top: 40px;
 }
@@ -261,7 +259,7 @@
   font-size: 0.8rem;
 }
 
-/* Loading e erro (reutilizando os nomes da lista) */
+
 .carregando-container {
   display: flex;
   flex-direction: column;
@@ -311,7 +309,7 @@
   opacity: 0.85;
 }
 
-/* Responsividade */
+
 @media (max-width: 768px) {
   .detalhes-container {
     grid-template-columns: 1fr;

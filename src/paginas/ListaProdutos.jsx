@@ -72,19 +72,13 @@ function ListaProdutos() {
       </div>
 
       <div className="filtros-container">
-        <div className="campo-busca">
-          <svg className="icone-busca" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#888" strokeWidth="2">
-            <circle cx="11" cy="11" r="7" />
-            <line x1="16.5" y1="16.5" x2="21" y2="21" />
-          </svg>
-          <input
-            type="text"
-            placeholder="Buscar produtos..."
-            value={busca}
-            onChange={handleBusca}
-            className="input-busca"
-          />
-        </div>
+        <input
+          type="text"
+          placeholder="Buscar produtos..."
+          value={busca}
+          onChange={handleBusca}
+          className="input-busca"
+        />
 
         <select
           value={categoriaSelecionada}
